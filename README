@@ -1,158 +1,194 @@
 # Hi, I'm Gustavo Marinho
 
-I'm focused on Java backend development, building REST APIs with Spring Boot, relational databases, Docker and Git.
+**Java Backend Developer | Spring Boot | REST APIs | IAM | Application Security**
 
-I develop portfolio projects and technical challenge solutions centered on **Java, Spring Boot, REST APIs, relational databases, Docker and Git**, with emphasis on authentication, validation, persistence, database migrations, API design, automated tests and application deployment.
+I'm a backend developer focused on Java, Spring Boot, REST APIs, database integration and application security.
 
-## Main stack
+Currently completing my degree in Systems Analysis and Development, with expected graduation in January 2027.
 
-* Java 21
-* Spring Boot
-* REST APIs
-* PostgreSQL
-* Spring Data JPA / Hibernate
-* Flyway
-* JWT / Spring Security
-* Docker and Docker Compose
-* Git and GitHub
-* JUnit
-* React and TypeScript
+I build backend applications, full-stack solutions and technical challenge projects involving business rules, authentication, authorization, database persistence, automated testing, event processing and containerized environments.
 
-## Featured projects
+I'm particularly interested in backend engineering, Identity and Access Management (IAM), cybersecurity and system integration.
 
-### Prioriza
+## Technical Skills
 
-A full-stack activity management application built to practice and demonstrate core backend development skills with Java and Spring Boot.
+| Category | Technologies and knowledge |
+|---|---|
+| Backend | Java 21, Spring Boot, Spring Web, REST APIs, Maven, NestJS |
+| Security & IAM | Spring Security, JWT, Keycloak, OAuth 2.0, OpenID Connect, RBAC, MFA, LDAP, Active Directory |
+| Databases | PostgreSQL, MySQL, SQL, NoSQL fundamentals |
+| Persistence | Spring Data JPA, Hibernate, Flyway, MikroORM |
+| Testing | JUnit, Mockito, MockMvc, Postman |
+| Infrastructure | Docker, Docker Compose, Linux, VirtualBox, SSH, Samba |
+| Frontend | React, TypeScript, Vite, Tailwind CSS |
+| Version Control | Git, GitHub |
+| Architecture | Layered Architecture, SOLID, Object-Oriented Programming, Event-Driven Architecture |
 
-The project includes a Spring Boot back-end, a React/TypeScript front-end, authentication, protected routes, CRUD operations, pagination, filters, database persistence, migrations and deployment.
+## Featured Projects
 
-**Backend**
+### Java IAM — Identity and Access Management
 
-* Java 21
-* Spring Boot
-* PostgreSQL
-* Spring Data JPA / Hibernate
-* Flyway
-* JWT / Spring Security
-* Docker Compose
+*Under active development*
 
-**Frontend**
+A Java-based Identity and Access Management project focused on authentication, authorization, identity management, directory services and application security.
 
-* React
-* TypeScript
-* Vite
-* Tailwind CSS
+**Technologies and scope:**
 
-**What the project includes**
-
-* Activity CRUD
-* Data validation
-* Pagination and filters
-* JWT authentication
-* Protected routes
-* Relational database integration
-* Database versioning with Flyway migrations
-* Docker-based local environment
-* Back-end and front-end deployment
-
-**Links**
-
-* Frontend: https://gustavomprado.github.io/prioriza-frontend/
-* Backend production: https://task-manager-api-njza.onrender.com
-* Health check: https://task-manager-api-njza.onrender.com/actuator/health
-* Backend repository: https://github.com/GustavoMPrado/prioriza-api
-* Frontend repository: https://github.com/GustavoMPrado/prioriza-frontend
-
-> Note: the backend is hosted on Render free tier, so the first request may take a little longer because of cold start.
+- Java and Spring Boot
+- Spring Security
+- Keycloak
+- OAuth 2.0 and OpenID Connect
+- Role-Based Access Control (RBAC)
+- Multi-Factor Authentication (MFA)
+- LDAP and directory services integration
+- Active Directory environment using Samba AD DC
+- Linux-based infrastructure
+- DNS and Kerberos fundamentals
+- REST APIs and security auditing
 
 ---
 
-### Recebivel API
+### Prioriza — Full-Stack Activity Management
 
-A back-end REST API for managing customers, charges, installments, due dates and payments for small businesses.
+A full-stack activity management application featuring a secure Java backend and a React/TypeScript frontend.
 
-The project is focused on practicing business rules, domain organization, persistence, validation, status control and API structure using Java and Spring Boot.
+**Technologies:** Java 21, Spring Boot, PostgreSQL, Spring Security, JWT, Hibernate, Flyway, Docker Compose, React and TypeScript.
 
-**Backend**
+**Key features:**
 
-* Java 21
-* Spring Boot
-* Maven
-* PostgreSQL
-* Spring Data JPA / Hibernate
-* Flyway
-* Docker
-* JUnit
+- Activity management
+- Authentication and protected routes
+- Pagination and filtering
+- Data validation
+- Database migrations
+- Containerized development environment
+- Backend and frontend deployment
 
-**What the project includes**
+**Links:**
 
-* Customer management
-* Charge management
-* Installment management
-* Due date and payment control
-* Status control
-* Business rules
-* Data validation
-* Error handling
-* Domain-based organization
-* Automated tests
+- [Live application](https://gustavomprado.github.io/prioriza-frontend/)
+- [Backend repository](https://github.com/GustavoMPrado/prioriza-api)
+- [Frontend repository](https://github.com/GustavoMPrado/prioriza-frontend)
+- [Backend API](https://task-manager-api-njza.onrender.com)
+- [Health check](https://task-manager-api-njza.onrender.com/actuator/health)
 
-**Repository**
-
-* Backend repository: https://github.com/GustavoMPrado/recebivel-api
+*The backend is hosted on Render's free tier and may experience cold starts.*
 
 ---
 
-### Stock Reconciliation API
+### Recebivel API — Financial Management
 
-A back-end technical challenge project built with Java and Spring Boot, focused on stock reconciliation based on marketplace events.
+A REST API designed to manage customers, charges, installments, due dates and payments for small businesses.
 
-The project simulates the processing of stock events, stock adjustments, order cancellation, duplicated events, out-of-order events and stock inconsistencies.
+**Technologies:** Java 21, Spring Boot, Maven, PostgreSQL, Hibernate, Flyway, Docker and JUnit.
 
-**Backend**
+**Key features:**
 
-* Java 21
-* Spring Boot
-* Maven
-* PostgreSQL
-* Spring Data JPA / Hibernate
-* Flyway
-* Docker
-* JUnit
+- Customer and charge management
+- Installment and payment management
+- Financial business rules
+- Status control
+- Data validation and exception handling
+- Domain-based organization
+- Automated testing
 
-**What the project includes**
+[Repository](https://github.com/GustavoMPrado/recebivel-api)
 
-* Event processing
-* Stock balance control
-* Idempotency handling
-* Logical duplicate detection
-* Out-of-order event handling
-* Stock inconsistency detection
-* Stock movement history
-* Automated tests
-* Docker-based local environment
-* API documentation with usage examples
+---
 
-**Repository**
+### Stock Reconciliation API — Gubee Technical Challenge
 
-* Backend repository: https://github.com/GustavoMPrado/gubee-stock-reconciliation
+A backend solution focused on stock reconciliation and marketplace event processing.
 
-## Currently studying
+**Technologies:** Java 21, Spring Boot, PostgreSQL, Hibernate, Flyway, Docker and JUnit.
 
-* Java and Spring Boot
-* REST API design
-* SQL and relational databases
-* Docker and Docker Compose
-* Microservices fundamentals
-* Kafka and event-driven architecture
-* CI/CD concepts
-* Cloud fundamentals
-* React and TypeScript
+**Key features:**
+
+- Marketplace event processing
+- Stock balance management
+- Idempotency
+- Logical duplicate detection
+- Out-of-order event handling
+- Stock inconsistency detection
+- Stock movement history
+- Automated testing
+
+[Repository](https://github.com/GustavoMPrado/gubee-stock-reconciliation)
+
+---
+
+### Baozi Store — E-commerce Backend
+
+A Java backend application for managing customers, products and orders within an e-commerce domain.
+
+**Technologies:** Java, Spring Boot, MySQL, Spring Data JPA, Hibernate and Docker.
+
+**Key features:**
+
+- Customer management
+- Product management
+- Order management
+- Relational database modeling
+- Layered backend architecture
+- REST API development
+
+[Repository](https://github.com/GustavoMPrado/baozi-store)
+
+---
+
+### Jungle Gaming — Distributed Wagering Processor
+
+*Technical challenge — under refinement*
+
+A backend technical challenge focused on distributed transaction processing, financial consistency and event-driven systems.
+
+**Technologies:** TypeScript, NestJS, Bun, PostgreSQL, MikroORM and Docker.
+
+**Technical scope:**
+
+- Financial transaction processing
+- Idempotency and duplicate prevention
+- Transactional consistency
+- Concurrency control
+- Event-driven architecture
+- Ledger-based transaction modeling
+- Inbox and Outbox patterns
+- Failure recovery strategies
+
+[Repository](https://github.com/GustavoMPrado/jungle-gaming-wagering)
+
+## Education
+
+**Associate Degree in Systems Analysis and Development**
+
+UNINTER — Expected graduation: January 2027.
+
+## Current Areas of Development
+
+- Advanced Java and Spring Boot
+- Identity and Access Management (IAM)
+- Identity Governance and Administration (IGA)
+- SailPoint Identity Security
+- Application and API security
+- Microservices and distributed systems
+- Apache Kafka and messaging systems
+- CI/CD and cloud infrastructure
+- Linux and network administration
+
+## Professional Interests
+
+- Java Backend Development
+- Software Engineering
+- Identity and Access Management
+- Cybersecurity
+- System Integration
+
+Open to junior backend development and IAM opportunities.
 
 ## Contact
 
-* GitHub: https://github.com/GustavoMPrado
-* LinkedIn: https://linkedin.com/in/gustavo-marinho-prado-79531b313
-* Email: [gmarinhoprado@gmail.com](mailto:gmarinhoprado@gmail.com)
+- [LinkedIn](https://linkedin.com/in/gustavo-marinho-prado-79531b313)
+- [GitHub](https://github.com/GustavoMPrado)
+- [Email](mailto:gmarinhoprado@gmail.com)
 
 
